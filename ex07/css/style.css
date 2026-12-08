@@ -1,0 +1,118 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #38252a;
+  background: #f7f1f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 42px 20px;
+}
+
+.promo-card {
+  width: min(100%, 860px);
+  margin: 0 auto;
+  padding: 26px 30px 32px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 15%);
+}
+
+h1 {
+  margin: 0;
+  padding: 14px;
+  background: #c8102e;
+  color: #fff;
+  font-size: 1.55rem;
+  text-align: center;
+}
+
+.dai-phu {
+  margin: 0 0 25px;
+  padding: 7px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.promo-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.column-divider {
+  background: #e5cbd1;
+}
+
+.promo-column {
+  min-width: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.product-image {
+  float: right;
+  width: min(42%, 145px);
+  height: auto;
+  margin: 2px 0 14px 14px;
+  border-radius: 5px;
+  object-fit: contain;
+}
+
+.promo-section {
+  margin-bottom: 20px;
+}
+
+.promo-section h2 {
+  margin: 0 0 8px;
+  color: #c8102e;
+  font-size: 1rem;
+}
+
+.promo-section h2::before {
+  content: "□";
+  margin-right: 7px;
+  color: #c8102e;
+  font-size: 1.1em;
+}
+
+.promo-section p {
+  margin: 0;
+}
+
+ol,
+ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+li + li {
+  margin-top: 8px;
+}
+
+@media (max-width: 650px) {
+  body {
+    padding: 18px 10px;
+  }
+
+  .promo-card {
+    padding: 18px 18px 24px;
+  }
+
+  .promo-columns {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .column-divider {
+    width: 100%;
+    height: 1px;
+  }
+}
