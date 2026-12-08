@@ -1,0 +1,159 @@
+:root {
+  --blue: #1668C1;
+  --blue-dark: #0d4a8c;
+  --page-bg: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: #333;
+  background: var(--page-bg);
+  line-height: 1.6;
+}
+
+.site-header {
+  background: var(--blue);
+  color: #fff;
+  padding: 20px 24px;
+}
+
+.site-header h1 {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 22px;
+  width: min(100%, 1100px);
+  margin: 24px auto;
+  padding: 0 16px;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 16px;
+  background: #fff;
+  border: 1px solid #dbe6f2;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 4px 14px rgb(22 104 193 / 8%);
+}
+
+.sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar a {
+  display: block;
+  padding: 9px 12px;
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.sidebar a:hover {
+  background: #e8f1fb;
+  color: var(--blue-dark);
+}
+
+main section {
+  margin-bottom: 26px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 5px 16px rgb(0 0 0 / 7%);
+  overflow: hidden;
+}
+
+main section h2 {
+  margin: 0;
+  padding: 11px 18px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 19px;
+}
+
+article {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  padding: 16px 18px;
+  border-top: 1px solid #eef2f7;
+}
+
+article:first-of-type {
+  border-top: 0;
+}
+
+article h3 {
+  margin: 0 0 6px;
+  color: var(--blue);
+  font-size: 17px;
+}
+
+article p {
+  margin: 0;
+  font-size: 15px;
+  text-align: justify;
+}
+
+article img {
+  display: block;
+  width: 140px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.placeholder {
+  margin: 0;
+  padding: 16px 18px;
+  font-style: italic;
+  color: #666;
+}
+
+.back-top {
+  margin: 0;
+  padding: 4px 18px 16px;
+  text-align: right;
+}
+
+.back-top a {
+  color: var(--blue);
+  font-size: 14px;
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  article {
+    grid-template-columns: 1fr;
+  }
+
+  article img {
+    width: 100%;
+    max-width: 240px;
+  }
+}

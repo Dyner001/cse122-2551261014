@@ -10,3 +10,13 @@ Xiao Proj
 
 Ảnh `ex02/images/greatwall.jpg`, `ex07/images/DoubleRich.jpg` do sinh viên cung cấp.
 
+### ex08
+
+- `ex08/images/betel.jpg` — [Betel-leaf and Areca-nut](https://commons.wikimedia.org/wiki/File:Betel-leaf_and_Areca-nut.jpg), Eraheem, CC BY-SA 3.0
+- `ex08/images/family-meal.jpg` — [Mâm cơm trong gia đình ở P3 Đông Hà năm 2016](https://commons.wikimedia.org/wiki/File:M%C3%A2m_c%C6%A1m_trong_gia_%C4%91%C3%ACnh_%E1%BB%9F_P3_%C4%90%C3%B4ng_H%C3%A0_n%C4%83m_2016_(1).jpg), Phương Huy, CC BY-SA 4.0
+- `ex08/images/nutrition.jpg` — [Healthy meal planning](https://commons.wikimedia.org/wiki/File:Healthy_meal_planning_with_fresh_fruits_and_vegetables_in_a_bright_kitchen_setting.jpg), Shixart1985, CC BY 2.0
+- `ex08/images/no-smoking.jpg` — [No Smoking Sign in the Wood](https://commons.wikimedia.org/wiki/File:No_Smoking_Sign_in_the_Wood.jpg), Jaroslav A. Polák, CC BY 4.0
+- `ex08/images/street-food.jpg` — [Vietnamese Street Food 01](https://commons.wikimedia.org/wiki/File:Vietnamese_Street_Food_01.jpg), Bao Hoang Huy, CC BY-SA 4.0
+- `ex08/images/children-music.jpg` — [Imani Milele Choir at Saint Edwards School (2022) 03](https://commons.wikimedia.org/wiki/File:Imani_Milele_Choir_at_Saint_Edwards_School_(2022)_03.jpg), Kiran891, CC BY-SA 4.0
+- `ex08/images/folk-music.jpg` — [Ðàn Bầu](https://commons.wikimedia.org/wiki/File:%C3%90%C3%A0n_B%E1%BA%A7u.jpg), Eustaquio Santimano, CC BY 2.0
+
