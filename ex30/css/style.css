@@ -1,0 +1,15 @@
+aside {
+  width: 230px;
+  flex: 0 0 230px;
+}
+
+.progress {
+  height: 6px;
+}
+
+@media (max-width: 767.98px) {
+  aside {
+    width: 100%;
+    flex-basis: 100%;
+  }
+}
