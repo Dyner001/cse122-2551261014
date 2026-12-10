@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: #eef3f8;
+  color: #263238;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 15%);
+}
+
+.the-form header {
+  padding: 20px 26px;
+  background: #0f766e;
+  color: #fff;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+}
+
+.the-form header p {
+  margin: 0;
+  color: rgb(255 255 255 / 85%);
+  font-size: 0.9rem;
+}
+
+form {
+  padding: 24px 26px 26px;
+}
+
+.dong2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.truong {
+  margin-bottom: 18px;
+}
+
+.dong2-cot .truong {
+  margin-bottom: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #334155;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #263238;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #0f766e;
+  outline: 3px solid rgb(15 118 110 / 18%);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.o-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.o-dong-y input {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+}
+
+.o-dong-y label {
+  margin: 0;
+  font-weight: 400;
+}
+
+.nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: #0f766e;
+  color: #fff;
+}
+
+button[type="submit"]:hover {
+  background: #0b5f58;
+}
+
+button[type="reset"] {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+button[type="reset"]:hover {
+  background: #cbd5e1;
+}
+
+@media (max-width: 560px) {
+  .dong2-cot {
+    grid-template-columns: 1fr;
+  }
+}
