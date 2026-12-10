@@ -31,6 +31,15 @@ Xiao Proj
 - `ex11/images/mekong-delta.jpg` — [Can Tho, Vietnam, Floating Market 2](https://commons.wikimedia.org/wiki/File:Can_Tho,_Vietnam,_Floating_Market_2.jpg), Vyacheslav Argenberg, CC BY 4.0
 - `ex11/images/phong-nha-cave.jpg` — [Phong Nha-Ke Bang cave3](https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg), Tycho, CC BY-SA 3.0
 
+### ex14
+
+- `ex14/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `ex14/images/son-doong-cave.jpg` — [Son Doong Cave DB (1)](https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg), Dave Bunnell, CC BY-SA 4.0
+- `ex14/images/ban-gioc-falls.jpg` — [Ban Gioc - Detian Falls2](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg), jankgo, CC BY 2.0
+- `ex14/images/fansipan.jpg` — [Fansipan summit pagoda stupa sea of clouds aerial view Sa Pa Vietnam](https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg), Vivu Vietnam, CC BY-SA 4.0
+- `ex14/images/mekong-delta.jpg` — [Can Tho, Vietnam, Floating Market 2](https://commons.wikimedia.org/wiki/File:Can_Tho,_Vietnam,_Floating_Market_2.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `ex14/images/phong-nha-cave.jpg` — [Phong Nha-Ke Bang cave3](https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg), Tycho, CC BY-SA 3.0
+
 ### ex25
 
 - `ex25/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
