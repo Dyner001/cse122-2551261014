@@ -20,6 +20,15 @@ Xiao Proj
 - `ex08/images/children-music.jpg` — [Imani Milele Choir at Saint Edwards School (2022) 03](https://commons.wikimedia.org/wiki/File:Imani_Milele_Choir_at_Saint_Edwards_School_(2022)_03.jpg), Kiran891, CC BY-SA 4.0
 - `ex08/images/folk-music.jpg` — [Ðàn Bầu](https://commons.wikimedia.org/wiki/File:%C3%90%C3%A0n_B%E1%BA%A7u.jpg), Eustaquio Santimano, CC BY 2.0
 
+### ex11
+
+- `ex11/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `ex11/images/son-doong-cave.jpg` — [Son Doong Cave DB (1)](https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg), Dave Bunnell, CC BY-SA 4.0
+- `ex11/images/ban-gioc-falls.jpg` — [Ban Gioc - Detian Falls2](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg), jankgo, CC BY 2.0
+- `ex11/images/fansipan.jpg` — [Fansipan summit pagoda stupa sea of clouds aerial view Sa Pa Vietnam](https://commons.wikimedia.org/wiki/File:Fansipan_summit_pagoda_stupa_sea_of_clouds_aerial_view_Sa_Pa_Vietnam.jpg), Vivu Vietnam, CC BY-SA 4.0
+- `ex11/images/mekong-delta.jpg` — [Can Tho, Vietnam, Floating Market 2](https://commons.wikimedia.org/wiki/File:Can_Tho,_Vietnam,_Floating_Market_2.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `ex11/images/phong-nha-cave.jpg` — [Phong Nha-Ke Bang cave3](https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg), Tycho, CC BY-SA 3.0
+
 ### ex25
 
 - `ex25/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
