@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: #fff7ed;
+  color: #292524;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.thedk {
+  width: 560px;
+  max-width: 100%;
+  padding: 26px 28px;
+  background: #fff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgb(194 65 12 / 8%);
+}
+
+.thedk h2 {
+  margin: 0 0 20px;
+  color: #7c2d12;
+  font-size: 1.3rem;
+}
+
+.truong {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #44403c;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e7e5e4;
+  border-radius: 8px;
+  background: #fff;
+  color: #292524;
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  outline: 3px solid rgb(194 65 12 / 15%);
+}
+
+input.loi {
+  border: 2px solid #dc2626;
+  background: #fef2f2;
+}
+
+input.ok {
+  border: 2px solid #16a34a;
+  background: #ffffff;
+}
+
+.tb {
+  min-height: 18px;
+  margin-top: 6px;
+  font-size: 0.82rem;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #c2410c;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #9a3412;
+}
+
+.baocao {
+  display: none;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  background: #f0fdf4;
+  color: #16a34a;
+  font-size: 0.88rem;
+}
+
+.baocao.hien {
+  display: block;
+}
