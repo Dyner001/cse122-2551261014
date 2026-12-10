@@ -32,3 +32,9 @@ Xiao Proj
 - `ex27/images/mekong-delta.jpg` — [Can Tho, Vietnam, Floating Market 2](https://commons.wikimedia.org/wiki/File:Can_Tho,_Vietnam,_Floating_Market_2.jpg), Vyacheslav Argenberg, CC BY 4.0
 - `ex27/images/phong-nha-cave.jpg` — [Phong Nha-Ke Bang cave3](https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg), Tycho, CC BY-SA 3.0
 
+### ex28
+
+- `ex28/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
+- `ex28/images/son-doong-cave.jpg` — [Son Doong Cave DB (1)](https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_(1).jpg), Dave Bunnell, CC BY-SA 4.0
+- `ex28/images/ban-gioc-falls.jpg` — [Ban Gioc - Detian Falls2](https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg), jankgo, CC BY 2.0
+
