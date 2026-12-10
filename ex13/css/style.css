@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #12151a;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.khung-dongho {
+  padding: 26px 30px 22px;
+  background: #000;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  box-shadow: 0 0 40px rgb(255 45 45 / 22%), 0 20px 40px rgb(0 0 0 / 60%);
+  text-align: center;
+}
+
+.dongho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dongho img {
+  display: block;
+  height: 100px;
+  width: auto;
+}
+
+.dongho .hai-cham {
+  margin: 0 2px;
+}
+
+.loi-chao {
+  margin: 18px 0 0;
+  color: #ffcf5c;
+  font-size: 1rem;
+  font-style: italic;
+}

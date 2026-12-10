@@ -10,6 +10,7 @@ Xiao Proj
 
 Ảnh `ex02/images/greatwall.jpg`, `ex07/images/DoubleRich.jpg` do sinh viên cung cấp.
 `ex12/images/background.gif` (họa tiết nền lặp) do sinh viên tự tạo.
+`ex13/images/00.gif`–`09.gif`, `ex13/images/colon.gif` (chữ số LED 7 thanh và dấu hai chấm nhấp nháy) do sinh viên tự tạo.
 
 ### ex08
 
