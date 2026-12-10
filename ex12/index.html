@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ứng dụng in lịch tờ theo Ngày – Tháng – Năm – bài tập JavaScript.">
+  <title>In lịch theo Ngày – Tháng – Năm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-bai">
+    <div class="tolich" id="ketqua">
+      <div class="nam">2026</div>
+      <div class="thang">Tháng 12</div>
+      <div class="ngay">24</div>
+      <div class="thu">Thứ Năm</div>
+    </div>
+
+    <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+
+    <form id="formlich">
+      <input type="number" id="ngay" name="ngay" min="1" max="31" placeholder="Ngày" aria-label="Ngày">
+      <input type="number" id="thang" name="thang" min="1" max="12" placeholder="Tháng" aria-label="Tháng">
+      <input type="number" id="nam" name="nam" min="1900" max="2100" placeholder="Năm" aria-label="Năm">
+      <button type="submit">In lịch</button>
+    </form>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

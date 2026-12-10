@@ -9,6 +9,7 @@ Xiao Proj
 - `ex06/images/Bat.gif` — [Phở bò, Cầu Giấy, Hà Nội](https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_b%C3%B2%2C_C%E1%BA%A7u_Gi%E1%BA%A5y%2C_H%C3%A0_N%E1%BB%99i.jpg), Codename5281, CC BY-SA 3.0
 
 Ảnh `ex02/images/greatwall.jpg`, `ex07/images/DoubleRich.jpg` do sinh viên cung cấp.
+`ex12/images/background.gif` (họa tiết nền lặp) do sinh viên tự tạo.
 
 ### ex08
 

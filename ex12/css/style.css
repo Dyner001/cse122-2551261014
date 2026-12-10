@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background-color: #e3edf7;
+  background-image: url("../images/background.gif");
+  background-repeat: repeat;
+  color: #263238;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  padding: 24px;
+  background: rgb(255 255 255 / 94%);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 20%);
+}
+
+.tolich {
+  padding: 18px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  text-align: center;
+}
+
+.tolich .nam {
+  color: #c62828;
+  font-size: 14px;
+}
+
+.tolich .thang {
+  margin: 2px 0;
+  color: #1565c0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.tolich .ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.tolich .thu {
+  margin-top: 2px;
+  color: #1565c0;
+  font-size: 18px;
+}
+
+.chao {
+  margin: 16px 0;
+  color: #c62828;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 10px;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+}
+
+form input {
+  width: 72px;
+  padding: 8px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: #263238;
+}
+
+form input:focus {
+  border-color: #1565c0;
+  outline: 3px solid rgb(21 101 192 / 18%);
+}
+
+form button {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #1565c0;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0d47a1;
+}
+
+@media (max-width: 440px) {
+  form {
+    flex-wrap: wrap;
+  }
+}
