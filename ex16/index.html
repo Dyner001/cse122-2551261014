@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm – bài tập JavaScript thao tác DOM.">
+  <title>Danh sách việc cần làm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <article class="ung-dung">
+    <header>
+      <h1>Danh sách việc cần làm</h1>
+      <p>Thêm việc mới, đánh dấu hoàn thành và theo dõi số việc còn lại trong ngày.</p>
+    </header>
+
+    <form class="thanh-nhap">
+      <input type="text" id="viec-moi" placeholder="Nhập việc cần làm..." autocomplete="off">
+      <button type="submit">Thêm</button>
+    </form>
+
+    <ul id="danh-sach"></ul>
+
+    <div class="chan-trang" id="thong-ke"></div>
+  </article>
+  <script src="js/script.js"></script>
+</body>
+</html>
