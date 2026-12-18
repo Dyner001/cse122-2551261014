@@ -11,7 +11,7 @@ Bộ sưu tập bài tập thực hành HTML5, CSS3 và JavaScript. Mỗi bài l
 - `js/script.js` — mã JavaScript (với các bài có yêu cầu).
 - `images/` — hình ảnh của bài, gọi bằng đường dẫn tương đối.
 
-Các bài đã hoàn thành: ex01 – ex22, ex25 – ex30.
+Các bài đã hoàn thành: ex01 – ex23, ex25 – ex30.
 
 ## Cài đặt (Installation)
 
@@ -103,6 +103,10 @@ cse122-2551261014/
 ### ex21
 
 - `ex21/images/logo-tt.gif`, `ex21/images/banner-bg.jpg`, `ex21/images/ad-01.gif`, `ex21/images/ad-02.gif` — do sinh viên tự tạo bằng Node.js (gifenc, jpeg-js)
+
+### ex23
+
+- `ex23/images/halong-bay.jpg`, `ex23/images/son-doong-cave.jpg`, `ex23/images/ban-gioc-falls.jpg`, `ex23/images/fansipan.jpg`, `ex23/images/mekong-delta.jpg`, `ex23/images/phong-nha-cave.jpg` — cùng nguồn ảnh Wikimedia Commons và giấy phép như `ex11/images/` (xem mục ex11 ở trên)
 
 ### ex25
 
