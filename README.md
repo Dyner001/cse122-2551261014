@@ -96,6 +96,10 @@ cse122-2551261014/
 
 - `ex19/images/muine.jpg` — [Vietnam, Mui Ne sand dunes](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dunes.jpg), Vyacheslav Argenberg, CC BY 4.0
 
+### ex20
+
+- `ex20/images/hoahong.gif` — [Red Rose flower](https://commons.wikimedia.org/wiki/File:Red_Rose_flower.JPG), Bijay Chaurasia, CC BY-SA 4.0 (bản sao từ `ex05/images/Rose.gif`)
+
 ### ex25
 
 - `ex25/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
