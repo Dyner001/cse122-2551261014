@@ -1,3 +1,11 @@
+:root {
+  --color-accent: #e65100;
+  --color-primary: #2e7d32;
+  --color-aside-bg: #f4fbf4;
+  --color-page-bg: #fffdf6;
+  --color-text: #3e2723;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,8 +13,8 @@
 body {
   margin: 0;
   padding: 40px 16px;
-  background: #fffdf6;
-  color: #3e2723;
+  background: var(--color-page-bg);
+  color: var(--color-text);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
 }
@@ -18,7 +26,7 @@ body {
 
 h1 {
   margin: 0 0 24px;
-  color: #e65100;
+  color: var(--color-accent);
   font-size: 30px;
   line-height: 1.25;
 }
@@ -44,7 +52,7 @@ h1 span {
 .cotbai p:first-of-type::first-letter {
   float: left;
   padding-right: 6px;
-  color: #e65100;
+  color: var(--color-accent);
   font-size: 3rem;
   font-weight: 700;
   line-height: 1;
@@ -59,14 +67,14 @@ h1 span {
 .hop-phu {
   margin-top: 24px;
   padding: 18px 22px;
-  border: 2px solid #2e7d32;
+  border: 2px solid var(--color-primary);
   border-radius: 10px;
-  background: #f4fbf4;
+  background: var(--color-aside-bg);
 }
 
 .hop-phu h2 {
   margin: 0 0 10px;
-  color: #2e7d32;
+  color: var(--color-primary);
   font-size: 1.15rem;
   font-style: italic;
 }
@@ -86,5 +94,16 @@ h1 span {
 @media (max-width: 720px) {
   .cotbai {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #1c1917;
+    --color-text: #f5f0e6;
+  }
+
+  .hop-phu {
+    color: #3e2723;
   }
 }
