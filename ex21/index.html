@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cổng thông tin Hệ thống bài tập Lập trình Web, bố cục 4 vùng bằng CSS Grid Areas.">
+  <title>Hệ thống bài tập Lập trình Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cong-thong-tin">
+    <header class="banner">
+      <img class="logo" src="images/logo-tt.gif" alt="Logo Hệ thống bài tập Lập trình Web">
+      <h1>Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <nav class="menu" aria-label="Menu chính">
+      <ul>
+        <li><a href="#html">Ngôn ngữ HTML</a></li>
+        <li><a href="#javascript">Ngôn ngữ JavaScript</a></li>
+        <li><a href="#doi-tuong">Các đối tượng trong JavaScript</a></li>
+        <li><a href="#css">CSS và bố cục hiện đại</a></li>
+      </ul>
+    </nav>
+
+    <main class="main">
+      <h2>Giới thiệu cổng thông tin</h2>
+      <p>Cổng thông tin tổng hợp kiến thức và bài tập thực hành môn Lập trình Web. Giao diện được xây dựng bằng CSS Grid với bản đồ vùng <code>grid-template-areas</code> gồm bốn khu vực: banner, menu, nội dung chính và cột quảng cáo.</p>
+
+      <section id="html">
+        <h3>Ngôn ngữ HTML</h3>
+        <p>Nền tảng của mọi trang web: cấu trúc tài liệu, các thẻ ngữ nghĩa HTML5 như header, nav, main, article, aside, section và biểu mẫu.</p>
+      </section>
+
+      <section id="javascript">
+        <h3>Ngôn ngữ JavaScript</h3>
+        <p>Ngôn ngữ lập trình cho trình duyệt: biến, hàm, sự kiện, xử lý DOM và các ứng dụng tương tác như đồng hồ số, máy tính bỏ túi.</p>
+      </section>
+
+      <section id="doi-tuong">
+        <h3>Các đối tượng trong JavaScript</h3>
+        <p>Làm việc với Object, Array, String, Date, Math và các đối tượng của trình duyệt như window, document.</p>
+      </section>
+
+      <section id="css">
+        <h3>CSS và bố cục hiện đại</h3>
+        <p>CSS3 với Flexbox, Grid, biến CSS, hiệu ứng chuyển động, filter và bố cục đáp ứng trên nhiều kích thước màn hình.</p>
+      </section>
+    </main>
+
+    <aside class="qc" aria-label="Quảng cáo">
+      <a href="#html">
+        <img src="images/ad-01.gif" alt="Quảng cáo khóa học HTML5">
+      </a>
+      <a href="#css">
+        <img src="images/ad-02.gif" alt="Quảng cáo CSS3 Grid">
+      </a>
+    </aside>
+  </div>
+</body>
+</html>
