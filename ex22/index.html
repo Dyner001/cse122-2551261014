@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Minh họa chuyển đổi giao diện Sáng / Tối bằng biến CSS và nút gạt JavaScript.">
+  <title>Chế độ Tối / Sáng với CSS Variables &amp; JS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="trang">
+    <header class="thanh-dau">
+      <h1>Chế độ Tối / Sáng</h1>
+      <button type="button" id="nut-gat" class="cong-gat" role="switch" aria-checked="false" aria-label="Chuyển chế độ Tối / Sáng"></button>
+    </header>
+
+    <main class="noi-dung">
+      <section class="the">
+        <h2>Giao diện thử nghiệm</h2>
+        <p>Trang này minh họa kỹ thuật Dark / Light Theme hiện đại bằng biến CSS (Custom Properties). Bảng màu được khai báo trong <code>:root</code> cho chế độ Sáng và ghi đè trong <code>body.toi</code> cho chế độ Tối.</p>
+        <p>Khi bấm nút gạt ở góc phải thanh đầu trang, lớp <code>.toi</code> được thêm hoặc bỏ khỏi <code>body</code>; mọi màu sắc trên trang tự động chuyển đổi mượt mà nhờ <code>transition</code>.</p>
+        <a class="nut-nhan" href="#bang-mau">Khám phá bảng màu</a>
+      </section>
+
+      <section class="the" id="bang-mau">
+        <h2>Bảng màu biến CSS</h2>
+        <ul class="danh-sach-mau">
+          <li><span class="o-mau o-nen"></span><code>--nen</code> — nền trang</li>
+          <li><span class="o-mau o-chu"></span><code>--chu</code> — màu chữ</li>
+          <li><span class="o-mau o-the"></span><code>--the</code> — nền thẻ</li>
+          <li><span class="o-mau o-vien"></span><code>--vien</code> — màu viền</li>
+          <li><span class="o-mau o-nhan"></span><code>--nhan</code> — màu nhấn</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
