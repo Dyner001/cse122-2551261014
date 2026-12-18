@@ -11,7 +11,7 @@ Bộ sưu tập bài tập thực hành HTML5, CSS3 và JavaScript. Mỗi bài l
 - `js/script.js` — mã JavaScript (với các bài có yêu cầu).
 - `images/` — hình ảnh của bài, gọi bằng đường dẫn tương đối.
 
-Các bài đã hoàn thành: ex01 – ex18, ex25 – ex30.
+Các bài đã hoàn thành: ex01 – ex22, ex25 – ex30.
 
 ## Cài đặt (Installation)
 
