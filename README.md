@@ -1,5 +1,53 @@
 # cse122-2551261014
-Xiao Proj
+
+Xiao Proj — Repository bài tập cá nhân môn CSE122 (Lập trình web), Trường Đại học Thủy lợi (TLU).
+
+## Giới thiệu (Description)
+
+Bộ sưu tập bài tập thực hành HTML5, CSS3 và JavaScript. Mỗi bài là một trang web tĩnh hoàn chỉnh, nằm trong một thư mục `exNN/` với cấu trúc thống nhất:
+
+- `index.html` — trang chính của bài, nạp CSS bằng `<link rel="stylesheet" href="css/style.css">` và JS bằng `<script src="js/script.js"></script>`.
+- `css/style.css` — toàn bộ phần định dạng giao diện.
+- `js/script.js` — mã JavaScript (với các bài có yêu cầu).
+- `images/` — hình ảnh của bài, gọi bằng đường dẫn tương đối.
+
+Các bài đã hoàn thành: ex01 – ex18, ex25 – ex30.
+
+## Cài đặt (Installation)
+
+Không cần cài đặt thư viện hay build. Chỉ cần tải mã nguồn về máy:
+
+```bash
+git clone https://github.com/Dyner001/cse122-2551261014.git
+cd cse122-2551261014
+```
+
+Có thể mở trực tiếp từng bài bằng trình duyệt (nhấp đúp vào `exNN/index.html`) hoặc chạy một máy chủ tĩnh nếu muốn:
+
+```bash
+python -m http.server 8000
+# sau đó mở http://localhost:8000/ex18/
+```
+
+## Sử dụng (Usage)
+
+- Xem trực tuyến qua GitHub Pages: `https://dyner001.github.io/cse122-2551261014/exNN/`
+  - Ví dụ: https://dyner001.github.io/cse122-2551261014/ex18/
+- Mỗi bài là một trang độc lập. Một số bài có tương tác JavaScript: in lịch theo ngày/tháng/năm (ex12), đồng hồ số thời gian thực (ex13), máy tính bỏ túi (ex15), quản lý việc cần làm (ex16), kiểm tra dữ liệu biểu mẫu (ex17), bảng điều khiển quản trị (ex30).
+
+## Tác giả (Author / Contact)
+
+- **Đỗ Đại Dương** (GitHub: [Dyner001](https://github.com/Dyner001)) — sinh viên CSE122, Trường Đại học Thủy lợi (TLU).
+- Liên hệ: qua GitHub Issues của repository này.
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551261014/
+├── ex01/ ... ex18/
+├── ex25/ ... ex30/
+└── README.md
+```
 
 ## Nguồn ảnh (Wikimedia Commons)
 
