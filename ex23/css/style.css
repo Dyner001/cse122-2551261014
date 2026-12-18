@@ -1,0 +1,120 @@
+:root {
+  --color-page-bg: #f4f6f8;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-overlay-dark: rgb(0 0 0 / 78%);
+  --color-overlay-light: rgb(0 0 0 / 0%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 16px;
+  background: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+.thu-vien {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dau-trang {
+  margin-bottom: 22px;
+}
+
+.dau-trang h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  letter-spacing: 0.01em;
+}
+
+.dau-trang p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.o-anh {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0f172a;
+  box-shadow: 0 8px 22px rgb(15 23 42 / 15%);
+  transition: box-shadow 0.35s ease;
+}
+
+.o-anh:hover {
+  box-shadow: 0 14px 30px rgb(15 23 42 / 28%);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 44px 14px 10px;
+  background: linear-gradient(180deg, var(--color-overlay-light), var(--color-overlay-dark));
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.o-anh:hover .lop-phu {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+  }
+
+  .o-anh {
+    box-shadow: 0 8px 22px rgb(0 0 0 / 45%);
+  }
+
+  .o-anh:hover {
+    box-shadow: 0 14px 30px rgb(0 0 0 / 65%);
+  }
+}
