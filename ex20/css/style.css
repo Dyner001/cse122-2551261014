@@ -1,0 +1,173 @@
+:root {
+  --color-frame-bg: #1c2226;
+  --color-page-bg: #10151a;
+  --color-text: #e6edf3;
+  --color-title: #cbd5e1;
+  --color-active: #0d6efd;
+  --color-nut-bg: #2b363d;
+  --color-nut-bg-hover: #3a4850;
+  --color-nut-border: #3b4a52;
+  --gold-1: #bf953f;
+  --gold-2: #fcf6ba;
+  --gold-3: #b38728;
+  --gold-4: #fbf5b7;
+  --gold-5: #aa771c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.phong-thi-nghiem {
+  width: 760px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--color-title);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.khung-anh {
+  width: 100%;
+  padding: 28px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: var(--color-frame-bg);
+  border-radius: 12px;
+  box-shadow: 0 18px 40px rgb(0 0 0 / 45%);
+}
+
+.anh-hoa {
+  display: block;
+  height: 300px;
+  width: auto;
+  max-width: 100%;
+  border-radius: 8px;
+  transition: filter 0.45s ease, transform 0.45s ease, opacity 0.45s ease,
+    mask-image 0.45s ease, -webkit-mask-image 0.45s ease;
+}
+
+.chu-nghe-thuat {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background-image: linear-gradient(100deg, var(--gold-1) 0%, var(--gold-2) 25%, var(--gold-3) 50%, var(--gold-4) 75%, var(--gold-5) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 760px;
+}
+
+.nut-hieu-ung {
+  padding: 8px 14px;
+  border: 1px solid var(--color-nut-border);
+  border-radius: 6px;
+  background: var(--color-nut-bg);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nut-hieu-ung:hover {
+  background: var(--color-nut-bg-hover);
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 2px solid #7fb3ff;
+  outline-offset: 2px;
+}
+
+.nut-hieu-ung.dang-chon {
+  background: var(--color-active);
+  border-color: var(--color-active);
+  color: #fff;
+  box-shadow: 0 0 12px rgb(13 110 253 / 55%);
+}
+
+.hieu-ung-gray {
+  filter: grayscale(1);
+}
+
+.hieu-ung-xray {
+  filter: grayscale(1) invert(1) contrast(1.15);
+}
+
+.hieu-ung-invert {
+  filter: invert(1);
+}
+
+.hieu-ung-flip-h {
+  transform: scaleX(-1);
+}
+
+.hieu-ung-flip-v {
+  transform: scaleY(-1);
+}
+
+.hieu-ung-glow {
+  filter: drop-shadow(0 0 6px #ffe066) drop-shadow(0 0 16px #ffb703) drop-shadow(0 0 28px #ff8800);
+}
+
+.hieu-ung-shadow {
+  filter: drop-shadow(5px 5px 0 rgb(0 0 0 / 70%));
+}
+
+.hieu-ung-bold-shadow {
+  filter: drop-shadow(10px 10px 0 rgb(0 0 0 / 90%)) drop-shadow(14px 14px 0 rgb(0 0 0 / 45%));
+}
+
+.hieu-ung-dropshadow {
+  filter: drop-shadow(10px 12px 10px rgb(0 0 0 / 75%));
+}
+
+.hieu-ung-blur {
+  filter: blur(3px);
+}
+
+.hieu-ung-wave {
+  filter: url("#song");
+}
+
+.hieu-ung-mask {
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 78%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 55%, transparent 78%);
+}
+
+.hieu-ung-alpha {
+  filter: opacity(0.35);
+}

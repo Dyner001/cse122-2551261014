@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter: 13 hiệu ứng ảnh hoa hồng.">
+  <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="phong-thi-nghiem">
+    <h1>Phòng thí nghiệm hiệu ứng ảnh</h1>
+
+    <div class="khung-anh">
+      <img id="anh-hoa" class="anh-hoa hieu-ung-gray" src="images/hoahong.gif" alt="Hoa hồng đỏ trong phòng thí nghiệm hiệu ứng ảnh">
+      <p class="chu-nghe-thuat">Special For You</p>
+    </div>
+
+    <div class="thanh-nut" role="toolbar" aria-label="13 hiệu ứng ảnh">
+      <button type="button" class="nut-hieu-ung dang-chon" data-hieu-ung="gray" aria-pressed="true">Gray</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="xray" aria-pressed="false">Xray</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="invert" aria-pressed="false">Invert</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="flip-h" aria-pressed="false">Flip H</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="flip-v" aria-pressed="false">FlipV</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="glow" aria-pressed="false">Glow</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="dropshadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="blur" aria-pressed="false">Blur</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="wave" aria-pressed="false">Wave</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="mask" aria-pressed="false">Mask</button>
+      <button type="button" class="nut-hieu-ung" data-hieu-ung="alpha" aria-pressed="false">Alpha</button>
+    </div>
+  </main>
+
+  <svg class="bo-loc-svg" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="turbulence" baseFrequency="0.012 0.05" numOctaves="2" seed="3" result="nhieu">
+          <animate attributeName="baseFrequency" dur="4s" values="0.012 0.05;0.02 0.075;0.012 0.05" repeatCount="indefinite"></animate>
+        </feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
