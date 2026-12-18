@@ -92,6 +92,10 @@ cse122-2551261014/
 
 - `ex18/images/sesbania-flower.jpg` — [Sesbania sesban flowers](https://commons.wikimedia.org/wiki/File:Sesbania_sesban_flowers.jpg), Dinesh Valke, CC BY-SA 2.0
 
+### ex19
+
+- `ex19/images/muine.jpg` — [Vietnam, Mui Ne sand dunes](https://commons.wikimedia.org/wiki/File:Vietnam,_Mui_Ne_sand_dunes.jpg), Vyacheslav Argenberg, CC BY 4.0
+
 ### ex25
 
 - `ex25/images/halong-bay.jpg` — [Sailing in Ha Long Bay 2, Vietnam](https://commons.wikimedia.org/wiki/File:Sailing_in_Ha_Long_Bay_2,_Vietnam.jpg), Vyacheslav Argenberg, CC BY 4.0
